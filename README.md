@@ -13,4 +13,4 @@ cd examples/HelloForm
 ./mvnw -q -DskipTests package
 ```
 
-The examples are adapted from [Juha Hinkula's backend-programming materials](https://github.com/Haaga-Helia-SOF003AS3A/backend-programming) and stay under the MIT License in `LICENSE` (Copyright 2019 Juha Hinkula).
+The examples are adapted from Juha Hinkula's backend-programming repository (https://github.com/Haaga-Helia-SOF003AS3A/backend-programming). Copyright 2019 Juha Hinkula, Copyright 2027 Jukka Juslin. Licensed under the MIT License; see LICENSE in this repository.

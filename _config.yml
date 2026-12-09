@@ -14,8 +14,7 @@ aux_links:
     - https://github.com/jusju/backend-programming2027
 aux_links_new_tab: true
 footer_content: >-
-  Examples adapted from Juha Hinkula's materials (MIT).
-  Course teacher Jukka Juslin, Haaga-Helia.
+  The examples are adapted from Juha Hinkula's backend-programming repository (https://github.com/Haaga-Helia-SOF003AS3A/backend-programming). Copyright 2019 Juha Hinkula, Copyright 2027 Jukka Juslin. Licensed under the MIT License; see LICENSE in this repository.
 exclude:
   - examples
   - README.md

@@ -51,4 +51,4 @@ cd examples/HelloForm
 
 ## Credit
 
-The examples are adapted from [Juha Hinkula's backend-programming repository](https://github.com/Haaga-Helia-SOF003AS3A/backend-programming). They remain under the MIT License, Copyright 2019 Juha Hinkula. See `LICENSE` in this repository.
+The examples are adapted from Juha Hinkula's backend-programming repository (https://github.com/Haaga-Helia-SOF003AS3A/backend-programming). Copyright 2019 Juha Hinkula, Copyright 2027 Jukka Juslin. Licensed under the MIT License; see LICENSE in this repository.
