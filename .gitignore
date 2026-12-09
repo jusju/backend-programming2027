@@ -2,6 +2,7 @@ target/
 _site/
 .jekyll-cache/
 .sass-cache/
+.bundle/
 vendor/
 .DS_Store
 *.iml
