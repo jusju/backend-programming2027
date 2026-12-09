@@ -1,0 +1,8 @@
+target/
+_site/
+.jekyll-cache/
+.sass-cache/
+vendor/
+.DS_Store
+*.iml
+.idea/
